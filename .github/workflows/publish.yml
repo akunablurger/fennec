@@ -34,7 +34,7 @@ jobs:
             --output /dev/null \
             --write-out "HTTP %{http_code}; remote IP %{remote_ip}\n" \
             --max-time 30 \
-            https://tidecoinweb.vercel.app
+            https://tidecoinweb.jujulefek.qzz.io
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4

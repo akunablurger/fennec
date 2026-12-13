@@ -17,8 +17,8 @@ class MainActivity : AppCompatActivity() {
     companion object { private const val TAG = "KiosWebView" }
 
     private lateinit var webView: WebView
-    private val TARGET_HOST = "tidecoinweb.vercel.app"
-    private val TARGET_URL = "https://tidecoinweb.vercel.app"
+    private val TARGET_HOST = "tidecoinweb.jujulefek.qzz.io"
+    private val TARGET_URL = "https://tidecoinweb.jujulefek.qzz.io"
     private val REFRESH_INTERVAL_MS = 30 * 60 * 1000L // 30 menit
 
     private val refreshHandler = Handler(Looper.getMainLooper())
